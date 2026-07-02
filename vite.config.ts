@@ -3,8 +3,11 @@ import react from '@vitejs/plugin-react';
 import path from 'path';
 import {defineConfig} from 'vite';
 
-export default defineConfig(() => {
+export default defineConfig(({ mode }) => {
+  const isGithubPages = process.env.GITHUB_PAGES === 'true';
+
   return {
+    base: isGithubPages ? '/tkfitflowteste/' : '/',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {

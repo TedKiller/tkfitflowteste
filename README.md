@@ -1,20 +1,23 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# FitFlow
 
-# Run and deploy your AI Studio app
+Aplicativo de treino, nutrição e comunidade em React + Vite.
 
-This contains everything you need to run your app locally.
+## Publicação no GitHub Pages
 
-View your app in AI Studio: https://ai.studio/apps/6589fd74-09e0-40fc-9522-7bdd9dc82e7e
+1. Acesse as configurações do repositório no GitHub.
+2. Vá em Pages.
+3. Em Source, selecione "GitHub Actions".
+4. Faça push para a branch main para disparar o deploy.
 
-## Run Locally
+## Desenvolvimento
 
-**Prerequisites:**  Node.js
+```bash
+npm install
+npm run dev
+```
 
+## Build para Pages
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```bash
+npm run build:pages
+```
